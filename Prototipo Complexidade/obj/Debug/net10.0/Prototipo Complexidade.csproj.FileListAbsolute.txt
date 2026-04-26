@@ -1,0 +1,22 @@
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/Prototipo Complexidade
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/Prototipo Complexidade.deps.json
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/Prototipo Complexidade.runtimeconfig.json
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/Prototipo Complexidade.dll
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/Prototipo Complexidade.pdb
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/Raylib-cs.dll
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/runtimes/linux-x64/native/libraylib.so
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/runtimes/osx-arm64/native/libraylib.dylib
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/runtimes/osx-x64/native/libraylib.dylib
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/runtimes/win-x64/native/raylib.dll
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/bin/Debug/net10.0/runtimes/win-x86/native/raylib.dll
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.csproj.AssemblyReference.cache
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.GeneratedMSBuildEditorConfig.editorconfig
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.AssemblyInfoInputs.cache
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.AssemblyInfo.cs
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.csproj.CoreCompileInputs.cache
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototip.8DF6D9C3.Up2Date
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.dll
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/refint/Prototipo Complexidade.dll
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.pdb
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/Prototipo Complexidade.genruntimeconfig.cache
+/home/kitsune/Programação/Faculdade/Prototipo Complexidade/obj/Debug/net10.0/ref/Prototipo Complexidade.dll
